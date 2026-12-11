@@ -1,6 +1,6 @@
 ---
 created: 2026-12-11T08:38:54-05:00
-modified: 2026-12-11T08:42:26-05:00
+modified: 2026-12-11T08:43:30-05:00
 ---
 
 # Silent retreat 2026
@@ -22,7 +22,7 @@ Friday, December 11
 Individual one-hour appointments as scheduled with your spiritual director.
 8:00-8:30 a.m. Breakfast (serving time)
 
-11 SD Tim
+11 SD Tim #240S
 
 12:00-12:30 p.m. Lunch (serving time)
 5:30-6:00 p.m. Dinner (serving time)
